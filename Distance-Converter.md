@@ -30,34 +30,34 @@ A screen shot of outstanding features
 
 |  Test No  |    Proposed Test     |    Data Entered   |   Expected Result   |    Actual Result    |
 |-----------|----------------------|-------------------|---------------------|---------------------|
-|    01     |  Miles to Feet|
-|    02     |  Miles to Metres|
-|    03     |  Miles to Inches|
-|    04     |  Miles to Kilometres|
-|    05     |  Miles to Centimetres|
-|    06     |  Feet to Miles|
-|    07     |  Feet to Metres|
-|    08     |  Feet to Inches|
-|    09     |  Feet to Kilometres|
-|    10     |  Feet to Centimetres|
-|    11     |  Metres to Miles|
-|    12     |  Metres to Feet|
-|    13     |  Metres to Inches|
-|    14     |  Metres to Kilometres|
-|    15     |  Metres to Centimetres|
-|    16     |  Inches to Miles|
-|    17     |  Inches to Feet|
-|    18     |  Inches to Metres|
-|    19     |  Inches to Kilometres|
-|    20     |  Inches to Centimetres|
-|    21     |  Kilometres to Miles|
-|    22     |  Kilometres to Feet|
-|    23     |  Kilometres to Metres|
-|    24     |  Kilometres to Inches|
-|    25     |  Kilometres to Centimetres|
-|    26     |  Centimetres to Miles|
-|    27     |  Centimetres to Feet|
-|    28     |  Centimetres to Metres|
-|    29     |  Centimetres to Inches|
-|    30     |  Centimetres to Kilometres|
+|    01     |  Miles to Feet| 1 | 5280 | < |
+|    02     |  Miles to Metres| 1 | 1609.34 |  < |
+|    03     |  Miles to Inches| 1 | 63360 |  < |
+|    04     |  Miles to Kilometres| 1 | 1.60934 |  < |
+|    05     |  Miles to Centimetres| 1 | 160934 |  < |
+|    06     |  Feet to Miles| 1 | 0.000189394 |  < |
+|    07     |  Feet to Metres| 1 | 0.3048 |  < |
+|    08     |  Feet to Inches| 1 | 12 |  < |
+|    09     |  Feet to Kilometres| 1 | 0.0003048 |  < |
+|    10     |  Feet to Centimetres| 1 | 30.48 |  < |
+|    11     |  Metres to Miles| 1 | 0.000621371 |  < |
+|    12     |  Metres to Feet| 1 | 3.28084 |  < |
+|    13     |  Metres to Inches| 1 | 39.3701 |  < |
+|    14     |  Metres to Kilometres| 1 | 0.001 |  < |
+|    15     |  Metres to Centimetres| 1 | 100 |  < |
+|    16     |  Inches to Miles| 1 | 0.00001578282 |  < |
+|    17     |  Inches to Feet| 1 | 0.0833333 |  < |
+|    18     |  Inches to Metres| 1 | 0.0254 |  < |
+|    19     |  Inches to Kilometres| 1 | 0.00002540005 |  < |
+|    20     |  Inches to Centimetres| 1 | 2.54 |  < |
+|    21     |  Kilometres to Miles| 1 | 0.621371 |  < |
+|    22     |  Kilometres to Feet| 1 | 3280.84 |  < |
+|    23     |  Kilometres to Metres| 1 | 1000 |  < |
+|    24     |  Kilometres to Inches| 1 | 39370.1 |  < |
+|    25     |  Kilometres to Centimetres| 1 | 100000 |  < |
+|    26     |  Centimetres to Miles| 1 | 0.00000621504 |  < |
+|    27     |  Centimetres to Feet| 1 | 0.0328084 |  < |
+|    28     |  Centimetres to Metres| 1 | 0.01 |  < |
+|    29     |  Centimetres to Inches| 1 | 0.393701 |  < |
+|    30     |  Centimetres to Kilometres| 1 | 0.00001 |  < |
 
