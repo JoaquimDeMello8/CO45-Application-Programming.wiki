@@ -27,6 +27,7 @@ A screen shot of outstanding features
 <img width="612" alt="image" src="https://user-images.githubusercontent.com/114756165/221369485-519dbb98-640a-43a6-9277-90b98734a846.png">
 
 # Blackbox Testing
+## Valid Blackbox Testing
 
 |  Test No  |    Proposed Test     |    Data Entered   |   Expected Result   |    Actual Result    |
 |-----------|----------------------|-------------------|---------------------|---------------------|
@@ -61,3 +62,9 @@ A screen shot of outstanding features
 |    29     |  Centimetres to Inches| 1 | 0.393701 |  < |
 |    30     |  Centimetres to Kilometres| 1 | 0.00001 |  < |
 
+
+## Invalid Blackbox Testing
+|  Test No  |    Proposed Test     |    Data Entered   |   Expected Result   |    Actual Result    |
+|-----------|----------------------|-------------------|---------------------|---------------------|
+|    01     |  Invalid distance | 5y | Error message | Error message |
+|    02     |  Invalid distance choice | 9 | Error message |  Error Message |
