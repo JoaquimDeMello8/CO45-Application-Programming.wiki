@@ -70,7 +70,9 @@ A screen shot of outstanding features
 |    02     |  Invalid distance choice | 9 | Error message |  Error Message |
 
 # Evaluation
-## Things that I could do better next time
+## Improvements, extensions and limitations of my code
 1. Make my code shorter and more efficient
 2. Be able to save conversions
 3. Be able to do more than one conversion in the running code
+4. To create a graphical user interface for my conversion
+5. Hosting a web page for people to use my conversion application
