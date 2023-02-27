@@ -1,9 +1,12 @@
 Welcome to my Distance Converter Page
 # Description 
 This application is a distance converter where you can choose the from/to measurement with a choice of 6 units and the program will output the conversion
-# UML Design
-## Activity Diagram
+# Design
+## UML Activity Diagram
 <img width="993" alt="image" src="https://user-images.githubusercontent.com/114756165/221046766-1166c767-c3bb-4a9a-9086-2ce27c76fea4.png">
+
+## UML Class Diagram
+<img width="211" alt="image" src="https://user-images.githubusercontent.com/114756165/221669381-3864e0af-b79a-479b-a97f-6172f120754a.png">
 
 # Required Screen Shots
 ## Screen Shot 1
