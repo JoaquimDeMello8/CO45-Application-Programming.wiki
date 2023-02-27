@@ -1,1 +1,1 @@
-Distance Converter by Joaquim De Mello
+BMI Calculator by Joaquim De Mello
