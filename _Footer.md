@@ -1,1 +1,1 @@
-BMI Calculator by Joaquim De Mello
+by Joaquim De Mello
