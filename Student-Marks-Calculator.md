@@ -20,3 +20,10 @@ This program allows a user to enter raw marks for 10 students. The program then 
 |03 |Grade C|50|C|C|
 |04 |Grade D|43|D|D|
 |05 |Grade F|20|F|F|
+
+# Evaluation
+1. To make a menu for the user to choose which function they want to use
+2. To be able to make this publicly available on the internet by hosting a web page
+3. For the program to save results in an external database 
+4. To add a graphical user interface
+5. To be able to tell students how close they were off of the next grade
