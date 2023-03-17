@@ -6,3 +6,4 @@ This program allows a user to enter raw marks for 10 students. The program then 
 <img width="982" alt="image" src="https://user-images.githubusercontent.com/114756165/225782434-1c381053-a4bd-49cc-a0a1-d2e47a24e13d.png">
 
 ## UML Class Diagram
+<img width="175" alt="image" src="https://user-images.githubusercontent.com/114756165/225785411-a194af88-b842-4c3c-9ca2-9bb3a58bc667.png">
