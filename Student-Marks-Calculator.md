@@ -11,3 +11,10 @@ This program allows a user to enter raw marks for 10 students. The program then 
 # Testing
 ## Console Screen Shot
 <img width="303" alt="image" src="https://user-images.githubusercontent.com/114756165/225785882-4700c1da-b742-4dba-881e-a982cb477edc.png">
+
+## Unit Testing
+|Test No|Proposed Test|Data Entered|Expected Result|Actual Result|
+|-------|-------------|------------|---------------|-------------|
+|01 |Grade F|20|F|F|
+|01 |Grade F|20|F|F|
+|01 |Grade F|20|F|F|
