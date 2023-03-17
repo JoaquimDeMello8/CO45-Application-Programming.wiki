@@ -15,6 +15,8 @@ This program allows a user to enter raw marks for 10 students. The program then 
 ## Unit Testing
 |Test No|Proposed Test|Data Entered|Expected Result|Actual Result|
 |-------|-------------|------------|---------------|-------------|
-|01 |Grade F|20|F|F|
-|01 |Grade F|20|F|F|
-|01 |Grade F|20|F|F|
+|01 |Grade A|71|A|A|
+|02 |Grade B|67|B|B|
+|03 |Grade C|50|C|C|
+|04 |Grade D|43|D|D|
+|05 |Grade F|20|F|F|
